@@ -71,7 +71,7 @@ Lead with the outcome in plain words, then the smallest visual that makes the sh
 - **Bulleted UI list** for new buttons, bars, and labels, each named in **bold** exactly as rendered.
 
 **Stack line**: a PR in a stack names its position, its spec, and its merge order:
-`Step 3 of 5 in docs/superpowers/specs/<date>-<topic>.md. Merge #77 first.`
+`Step 3 of 5 in docs/specs/<date>-<topic>.md. Merge #77 first.`
 A design PR lists the whole stack in order. A final-review PR names the PRs it follows up.
 
 ## Evidence
