@@ -23,10 +23,6 @@ That's it. Your agent picks up the rules and skills the next time you start it.
 
 The brainstorming skill can show designs in your browser. That part needs [Node.js](https://nodejs.org).
 
-## Credits
-
-`brainstorming` and `writing-plans` come from [Superpowers](https://github.com/obra/superpowers) by Jesse Vincent, under the MIT license.
-
 ## License
 
 [MIT](LICENSE)
