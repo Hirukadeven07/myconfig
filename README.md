@@ -12,12 +12,7 @@ Rules and skills that make AI coding agents work like careful engineers. They ch
 ## How to use it
 
 1. Copy `AGENTS.md` into the root of your project.
-2. Copy the skill folders you want into your agent's skills folder. For Claude Code, that's `.claude/skills/` in your project, or `~/.claude/skills/` to use them in every project.
-3. **Claude Code only:** create a `CLAUDE.md` file in your project root containing this one line, so the rules get loaded:
-
-   ```
-   @AGENTS.md
-   ```
+2. Copy the skill folders you want into your agent's skills folder.
 
 That's it. Your agent picks up the rules and skills the next time you start it.
 
